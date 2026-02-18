@@ -7,7 +7,6 @@ const logListRef = useRef(null);
 
 const [content, setContent] = useState('');
 
-// ⭐ ADDED — THEME STATE (SAFE)
 const [theme, setTheme] = useState('dark');
 
 const undoStack = useRef(['']);
@@ -23,7 +22,7 @@ const highlightCallCount = useRef(0);
 
 window.getHighlightCallCount = () => highlightCallCount.current;
 
-// ⭐ ADDED — APPLY THEME TO HTML
+
 useEffect(() => {
 if (theme === 'light') {
 document.documentElement.setAttribute('data-theme', 'light');
@@ -301,7 +300,6 @@ return () => {
 return (
 <>
   
-  {/* ⭐ THEME TOGGLE — NOW OUTSIDE */}
   <button
     onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
     style={{
