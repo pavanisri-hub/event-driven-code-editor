@@ -72,7 +72,25 @@ The editor supports the following shortcuts (both Ctrl and Cmd for cross-platfor
 
 ## Project Structure
 
-root/ │ ├── src/ │   ├── App.jsx │   ├── index.css │   ├── main.jsx │   ├── App.css │   └── assets/ │ ├── public/ ├── docker-compose.yml ├── Dockerfile ├── .env.example ├── package.json ├── package-lock.json ├── index.html ├── vite.config.js └── README.md
+root/
+│
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── main.jsx
+│   ├── index.css
+│   └── assets/
+│
+├── public/
+│
+├── docker-compose.yml
+├── Dockerfile
+├── .env.example
+├── package.json
+├── package-lock.json
+├── index.html
+├── vite.config.js
+└── README.md
 
 ---
 
